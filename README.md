@@ -22,7 +22,13 @@ Agire a livello di proxy sulla propria macchina è un modo veloce ed efficace pe
 
 ## 🚀 Installazione
 
-1. **Installa mitmproxy**:
+1. **Installa mitmproxy** (scegli un metodo):
+
+   **Opzione A - Installer Windows (Raccomandato)**:
+   - Scarica da [mitmproxy.org](https://mitmproxy.org/)
+   - Esegui l'installer `.exe`
+   
+   **Opzione B - pip**:
    ```bash
    pip install mitmproxy
    ```
