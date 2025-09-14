@@ -165,6 +165,22 @@ Questo progetto è rilasciato sotto licenza MIT. Vedi il file `LICENSE` per i de
 - [Documentazione mitmproxy](https://docs.mitmproxy.org/)
 - [Guida regex Python](https://docs.python.org/3/library/re.html)
 
----
+## ✍️ Crediti
 
-**Disclaimer**: Questo strumento è fornito "così com'è" senza garanzie. L'utente è responsabile dell'uso conforme alle leggi e ai termini di servizio applicabili. Non viene fornito supporto tecnico. 
+![Search Foundry](https://github.com/Search-Foundry/seo-tool-skeleton/raw/master/screenshots/SearchFoundryLogo.svg)
+
+
+- A cura di [Martino Mosna](https://www.martinomosna.com), parte del collettivo [Search Foundry](https://www.searchfoundry.pro)
+
+## Licenza
+
+Questo progetto è distribuito con licenza [MIT](LICENSE).
+
+---
+© 2025 Martino Mosna - Founding member of Search Foundry
+
+Made with ❤️ and 🤖
+
+Questo progetto è rilasciato a scopo didattico e sperimentale.
+
+Se ti è stato utile, lascia una ⭐️ su GitHub!
